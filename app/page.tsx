@@ -206,9 +206,7 @@ export default function VehicleDashboard() {
               <span className="font-semibold text-lg">API Status Notice</span>
             </div>
             <p className="text-base">{error}</p>
-            <p className="text-sm mt-2 opacity-75">
-              Some endpoints may be temporarily unavailable or require authentication
-            </p>
+           
           </div>
         )}
 
@@ -281,11 +279,9 @@ export default function VehicleDashboard() {
             </div>
           </div>
           <p className="text-slate-600 dark:text-slate-300 font-medium text-lg">
-            Built with Next.js, TypeScript, and Tailwind CSS for Kuala.io
+            Built by Sik-Wa for Kuala.io
           </p>
-          <p className="text-sm text-slate-500 dark:text-slate-400">
-            Demonstrating modern web development practices and API integration
-          </p>
+         
         </div>
       </div>
 
